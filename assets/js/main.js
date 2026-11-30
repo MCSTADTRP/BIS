@@ -3,7 +3,9 @@
 
   var I18N = {
     de: {
-      nav_home: "Home", nav_tattoos: "Tattoos", nav_team: "Mitarbeiter", nav_location: "Standort",
+      nav_home: "Home", nav_tattoos: "Tattoos", nav_team: "Mitarbeiter", nav_location: "Standort", nav_booking: "Termin", book_eyebrow: "Dein nächstes Tattoo", book_title: "TERMIN", book_tablet: "Termin übers Tablet beantragen",
+      book_pic: "Hier kommt noch ein Bild hin", book_soon: "(Coming Soon)", book_phone: "Jetzt telefonisch einen Termin vereinbaren",
+      book_text: "Ruf uns an und mach deinen Termin zum Tattoo-Stechen aus. Nenn uns am besten gleich die Nummer deines Wunschmotivs.",
       hero_tagline: "BIS — Bandar Inc Society · Central-Bay",
       hero_desc: "Du möchtest deinem Körper Permanente Tinte verpassen? Hier bist du Richtig!",
       hero_cta1: "Galerie entdecken", hero_cta2: "Standort ansehen", hero_scroll: "Scroll",
@@ -12,10 +14,9 @@
       col_price: "Preis", col_number: "Nr.", col_image: "Bild", col_sessions: "Sitzungen", col_info: "Information",
       gallery_empty: "Noch keine Tattoos in dieser Kategorie", gallery_noresults: "Keine Treffer",
       confirm_tattoo: "Dieses Tattoo entfernen?", confirm_staff: "Diesen Mitarbeiter entfernen?",
-      team_eyebrow: "Die Kuratoren", team_title: "MITARBEITER",
-      team_sub: "Präzision ohne Kompromiss. Zertifiziert in Hygiene und Sterilisation.",
-      grp_artist: "Tätowierer", grp_assist: "Assistenz", job_marketing: "Marketing-Manager", team_empty: "Noch keine Mitarbeiter",
-      loc_eyebrow: "Das Refugium", loc_title: "STANDORT", loc_reception: "Empfang", loc_room: "Tattoo-Saal",
+      team_eyebrow: "Tätowierer & mehr", team_title: "MITARBEITER",
+      grp_lead: "Geschäftsführung", grp_deputy: "Stellvertretende Geschäftsführung", grp_staff: "Mitarbeiter", job_artist: "Tätowierer", job_assist: "Assistenz", job_marketing: "Marketing-Manager", job_chief: "Chief Assistant Artist Manager Tattooing and Wellbeing", team_empty: "Noch keine Mitarbeiter",
+      loc_eyebrow: "Hier sind wir", loc_title: "STANDORT", loc_reception: "Empfang", loc_room: "Tattoo-Saal",
       loc_map: "Central-Bay · United-Islands", loc_map_hint: "Ziehen · Zoomen",
       loc_address: "Adresse", loc_phone: "Telefon",
       footer_nav: "Navigation", footer_contact: "Kontakt",
@@ -45,24 +46,28 @@
       price_card: "Karte", price_cash: "Bar", add_to_cart: "In den Warenkorb",
       cart_title: "Warenkorb", cart_empty: "Dein Warenkorb ist leer.",
       cart_remove: "Entfernen", cart_code: "Rabattcode", cart_code_ph: "Code eingeben", cart_apply: "Einlösen",
-      cart_code_bad: "Dieser Code ist ungültig.", cart_code_ok: "Code {c} aktiv: {p}% Rabatt",
+      cart_code_bad: "Dieser Code ist ungültig.", cart_code_ok: "Code {c} aktiv: {p}% Rabatt", cart_code_ok_max: "Code {c} aktiv: {p}% Rabatt auf max. {n} Tattoos",
       cart_pay: "Zahlungsart", pay_cash: "Bargeld", pay_card: "Karte",
       cart_discounts: "Mengenrabatt", cart_tier: "ab {n} Tattoos {p}%",
       cart_next: "Noch {n} Tattoo(s) bis {p}% Rabatt!",
-      sum_sub: "Zwischensumme", sum_vol: "Mengenrabatt {p}%", sum_code: "Rabattcode {c} {p}%",
+      sum_sub: "Zwischensumme", sum_vol: "Mengenrabatt {p}%", sum_code: "Rabattcode {c} {p}%", sum_code_max: "Rabattcode {c} {p}% (max. {n} Tattoos)",
       sum_total: "Gesamt", sum_down: "Zu deinen Gunsten auf volle 50 gerundet", sum_save: "Du sparst mit Bargeld",
       cart_done: "Fertig", cart_clear: "Leeren",
-      order_title: "BIS Bestellung", order_items: "Tattoos", order_discount: "Rabatt",
-      order_total_cash: "Gesamt Bargeld", order_total_card: "Gesamt Karte", order_pay: "Zahlungsart", order_tip: "Trinkgeld", order_to_pay: "Zu zahlen",
+      receipt_view: "Beleg ansehen", receipt_heading: "Dein Beleg", receipt_title: "BESTELLBELEG", receipt_no: "Beleg-Nr.", receipt_date: "Datum", receipt_discount: "Rabatt", receipt_total: "GESAMT",
+      receipt_agb: "AGB akzeptiert", receipt_sessions: "Jede Sitzung wird einzeln vor Beginn bezahlt. Mindestens {d} Tage zwischen zwei Sitzungen.",
+      receipt_noproof: "Kein Zahlungsnachweis. Bezahlt wird im Studio vor dem Tätowieren.", receipt_thanks: "Danke und bis bald!",
+      receipt_download: "Herunterladen", receipt_hint: "Am Handy kannst du das Bild auch gedrückt halten und speichern.", receipt_fail: "Herunterladen ging nicht. Mach bitte einen Screenshot.",
+      order_pay: "Zahlungsart", order_tip: "Trinkgeld", order_to_pay: "Zu zahlen",
       tip_title: "Unterstütze unsere Tätowierer!", tip_text: "Noch ein kleines Trinkgeld für die Nadelkünstler?",
       tip_100: "Legende", tip_50: "Stark", tip_20: "Okay …", tip_none: "gar kein Trinkgeld",
-      tip_yes_title: "Du bist der Hammer!", tip_yes_text: "Deine Bestellung ist mit Trinkgeld kopiert. Zeig sie uns im Studio.",
-      tip_no_title: "Oh. Okay.", tip_no_text: "Unsere Tätowierer weinen kurz. Deine Bestellung ist trotzdem kopiert.",
-      tip_fail: "Kopieren hat nicht geklappt. Markiere den Text und kopiere ihn selbst.",
-      price_soon: "Preis folgt", agb_link: "AGB", agb_title: "Allgemeine Geschäftsbedingungen"
+      tip_yes_title: "Du bist der Hammer!", tip_yes_text: "Dein Beleg ist fertig. Zeig ihn uns im Studio.",
+      tip_no_title: "Oh. Okay.", tip_no_text: "Unsere Tätowierer weinen kurz. Dein Beleg ist trotzdem fertig.",
+      price_soon: "Preis folgt", agb_link: "AGB", agb_accept: "Ich akzeptiere die AGB", agb_read: "AGB lesen", agb_missing: "Bitte akzeptiere zuerst die AGB.", agb_title: "Allgemeine Geschäftsbedingungen"
     },
     hi: {
-      nav_home: "होम", nav_tattoos: "टैटू", nav_team: "कर्मचारी", nav_location: "स्थान",
+      nav_home: "होम", nav_tattoos: "टैटू", nav_team: "कर्मचारी", nav_location: "स्थान", nav_booking: "अपॉइंटमेंट", book_eyebrow: "आपका अगला टैटू", book_title: "अपॉइंटमेंट", book_tablet: "टैबलेट से अपॉइंटमेंट माँगें",
+      book_pic: "यहाँ जल्द एक तस्वीर आएगी", book_soon: "(जल्द आ रहा है)", book_phone: "अभी फ़ोन से अपॉइंटमेंट लें",
+      book_text: "टैटू बनवाने के लिए हमें फ़ोन करें और अपॉइंटमेंट तय करें। अपने पसंदीदा डिज़ाइन का नंबर साथ ही बता दें।",
       hero_tagline: "BIS — बंदर इंक सोसाइटी · सेंट्रल-बे",
       hero_desc: "क्या आप अपने शरीर पर स्थायी स्याही लगवाना चाहते हैं? आप बिल्कुल सही जगह पर हैं!",
       hero_cta1: "गैलरी खोजें", hero_cta2: "स्थान देखें", hero_scroll: "स्क्रॉल",
@@ -71,10 +76,9 @@
       col_price: "मूल्य", col_number: "क्र.", col_image: "तस्वीर", col_sessions: "सत्र", col_info: "जानकारी",
       gallery_empty: "इस श्रेणी में अभी कोई टैटू नहीं", gallery_noresults: "कोई परिणाम नहीं",
       confirm_tattoo: "यह टैटू हटाएं?", confirm_staff: "इस कर्मचारी को हटाएं?",
-      team_eyebrow: "कलाकार", team_title: "कर्मचारी",
-      team_sub: "बिना समझौते सटीकता। स्वच्छता और नस्यकरण में प्रमाणित।",
-      grp_artist: "टैटू कलाकार", grp_assist: "सहायक", job_marketing: "मार्केटिंग मैनेजर", team_empty: "अभी तक कोई कर्मचारी नहीं",
-      loc_eyebrow: "आश्रय", loc_title: "स्थान", loc_reception: "स्वागत कक्ष", loc_room: "टैटू-कक्ष",
+      team_eyebrow: "टैटू कलाकार और भी", team_title: "कर्मचारी",
+      grp_lead: "प्रबंधन", grp_deputy: "उप-प्रबंधन", grp_staff: "कर्मचारी", job_artist: "टैटू कलाकार", job_assist: "सहायक", job_marketing: "मार्केटिंग मैनेजर", job_chief: "चीफ़ असिस्टेंट आर्टिस्ट मैनेजर, टैटूइंग एंड वेलबीइंग", team_empty: "अभी तक कोई कर्मचारी नहीं",
+      loc_eyebrow: "हम यहाँ हैं", loc_title: "स्थान", loc_reception: "स्वागत कक्ष", loc_room: "टैटू-कक्ष",
       loc_map: "सेंट्रल-बे · यूनाइटेड-आइलैंड्स", loc_map_hint: "खींचें · ज़ूम करें",
       loc_address: "पता", loc_phone: "फ़ोन",
       footer_nav: "नेविगेशन", footer_contact: "संपर्क",
@@ -104,21 +108,23 @@
       price_card: "कार्ड", price_cash: "नकद", add_to_cart: "कार्ट में जोड़ें",
       cart_title: "कार्ट", cart_empty: "आपका कार्ट खाली है।",
       cart_remove: "हटाएं", cart_code: "छूट कोड", cart_code_ph: "कोड दर्ज करें", cart_apply: "लागू करें",
-      cart_code_bad: "यह कोड अमान्य है।", cart_code_ok: "कोड {c} सक्रिय: {p}% छूट",
+      cart_code_bad: "यह कोड अमान्य है।", cart_code_ok: "कोड {c} सक्रिय: {p}% छूट", cart_code_ok_max: "कोड {c} सक्रिय: अधिकतम {n} टैटू पर {p}% छूट",
       cart_pay: "भुगतान का तरीका", pay_cash: "नकद", pay_card: "कार्ड",
       cart_discounts: "मात्रा पर छूट", cart_tier: "{n} टैटू से {p}%",
       cart_next: "{p}% छूट के लिए {n} टैटू और!",
-      sum_sub: "उप-योग", sum_vol: "मात्रा छूट {p}%", sum_code: "छूट कोड {c} {p}%",
+      sum_sub: "उप-योग", sum_vol: "मात्रा छूट {p}%", sum_code: "छूट कोड {c} {p}%", sum_code_max: "छूट कोड {c} {p}% (अधिकतम {n} टैटू)",
       sum_total: "कुल", sum_down: "आपके फ़ायदे में पूरे 50 पर घटाया गया", sum_save: "नकद से आपकी बचत",
       cart_done: "हो गया", cart_clear: "खाली करें",
-      order_title: "BIS ऑर्डर", order_items: "टैटू", order_discount: "छूट",
-      order_total_cash: "कुल नकद", order_total_card: "कुल कार्ड", order_pay: "भुगतान", order_tip: "टिप", order_to_pay: "देय राशि",
+      receipt_view: "रसीद देखें", receipt_heading: "आपकी रसीद", receipt_title: "ऑर्डर रसीद", receipt_no: "रसीद क्र.", receipt_date: "तारीख", receipt_discount: "छूट", receipt_total: "कुल",
+      receipt_agb: "नियम व शर्तें स्वीकार", receipt_sessions: "हर सत्र का भुगतान शुरू होने से पहले अलग से होता है। दो सत्रों के बीच कम से कम {d} दिन।",
+      receipt_noproof: "यह भुगतान का सबूत नहीं है। भुगतान स्टूडियो में टैटू से पहले होता है।", receipt_thanks: "धन्यवाद, फिर मिलेंगे!",
+      receipt_download: "डाउनलोड करें", receipt_hint: "फ़ोन पर तस्वीर को दबाकर रखें और सेव करें।", receipt_fail: "डाउनलोड नहीं हो सका। कृपया स्क्रीनशॉट लें।",
+      order_pay: "भुगतान", order_tip: "टिप", order_to_pay: "देय राशि",
       tip_title: "हमारे टैटू कलाकारों का साथ दें!", tip_text: "सुई के कलाकारों के लिए थोड़ी सी टिप?",
       tip_100: "लीजेंड", tip_50: "शानदार", tip_20: "ठीक है …", tip_none: "कोई टिप नहीं",
-      tip_yes_title: "आप कमाल हैं!", tip_yes_text: "आपका ऑर्डर टिप के साथ कॉपी हो गया है। इसे स्टूडियो में हमें दिखाएं।",
-      tip_no_title: "ओह। ठीक है।", tip_no_text: "हमारे कलाकार थोड़ा रो लेंगे। आपका ऑर्डर फिर भी कॉपी हो गया है।",
-      tip_fail: "कॉपी नहीं हो सका। टेक्स्ट चुनकर खुद कॉपी करें।",
-      price_soon: "मूल्य जल्द", agb_link: "नियम व शर्तें", agb_title: "सामान्य नियम व शर्तें"
+      tip_yes_title: "आप कमाल हैं!", tip_yes_text: "आपकी रसीद तैयार है। इसे स्टूडियो में हमें दिखाएं।",
+      tip_no_title: "ओह। ठीक है।", tip_no_text: "हमारे कलाकार थोड़ा रो लेंगे। आपकी रसीद फिर भी तैयार है।",
+      price_soon: "मूल्य जल्द", agb_link: "नियम व शर्तें", agb_accept: "मुझे नियम व शर्तें स्वीकार हैं", agb_read: "शर्तें पढ़ें", agb_missing: "कृपया पहले नियम व शर्तें स्वीकार करें।", agb_title: "सामान्य नियम व शर्तें"
     }
   };
 
@@ -126,10 +132,12 @@
     "Imran Kumar": "इमरान कुमार",
     "Karan Gupta": "करण गुप्ता",
     "Ajay Bhatt": "अजय भट्ट",
+    "Amit Roy": "अमित रॉय",
+    "Arjun Gupta": "अर्जुन गुप्ता",
     "Tayler Creed": "टेलर क्रीड"
   };
   var CATS = ["face", "chest", "back", "armR", "armL", "legR", "legL"];
-  var ROLES = ["artist", "assist"];
+  var ROLES = ["lead", "deputy", "staff"];
   var LANG_KEY = "bis_lang";
   var ADMIN_KEY = "bis_admin";
   var DATA_KEY = "bis_admin_data";
@@ -264,6 +272,7 @@
     renderChips();
     renderTattoos();
     renderTeam();
+    renderBooking();
     renderCart();
     renderAgb();
   }
@@ -278,7 +287,8 @@
       list.appendChild(item);
     });
   }
-  $("#agbBtn").addEventListener("click", function () { $("#agbDialog").showModal(); $("#agbList").scrollTop = 0; });
+  function openAgb() { $("#agbDialog").showModal(); $("#agbList").scrollTop = 0; }
+  $("#agbBtn").addEventListener("click", openAgb);
 
   function fillSelect(sel, opts) {
     var cur = sel.value;
@@ -421,7 +431,7 @@
 
   var CART_KEY = "bis_cart";
   var cart = { items: {}, pay: "cash", code: "" };
-  var codeDraft = "", codeMsg = null;
+  var codeDraft = "", codeMsg = null, agbOk = false;
   try {
     var savedCart = JSON.parse(localStorage.getItem(CART_KEY));
     if (savedCart && savedCart.items) {
@@ -451,69 +461,58 @@
     saveCart(); renderCart(); renderTattoos();
   }
 
+  function codeInfo(key) {
+    var c = key ? config.codes[key] : null;
+    if (!c) return { pct: 0, max: 0 };
+    return typeof c === "object" ? { pct: c.pct || 0, max: c.max || 0 } : { pct: c, max: 0 };
+  }
+
   function calc() {
-    var lines = [], count = 0, sumCard = 0, sumCash = 0;
+    var lines = [], count = 0, sumCard = 0, sumCash = 0, unitsCard = [], unitsCash = [];
     Object.keys(cart.items).forEach(function (id) {
       var x = findTattoo(id);
       if (!x) { delete cart.items[id]; return; }
       var q = cart.items[id];
       lines.push({ x: x, q: q });
       count += q; sumCard += priceCard(x) * sessOf(x) * q; sumCash += priceCash(x) * sessOf(x) * q;
+      for (var i = 0; i < q; i++) { unitsCard.push(priceCard(x) * sessOf(x)); unitsCash.push(priceCash(x) * sessOf(x)); }
     });
     var volPct = 0, nextTier = null;
     config.volumeDiscounts.forEach(function (d) {
       if (count >= d.min) volPct = d.pct; else if (!nextTier) nextTier = d;
     });
-    var codePct = cart.code ? (config.codes[cart.code] || 0) : 0;
-    var pct = config.stackDiscounts ? volPct + codePct : Math.max(volPct, codePct);
-    function side(sub) {
-      var d = round2(sub * pct / 100), exact = round2(sub - d), total = exact, step = config.totalRoundTo;
-      if (pct > 0 && step > 0) total = Math.floor((exact + 0.001) / step) * step;
+    var code = codeInfo(cart.code), codePct = code.pct;
+    var combined = config.stackDiscounts ? volPct + codePct : Math.max(volPct, codePct);
+    var pct = code.max ? volPct : combined;
+    function side(sub, units) {
+      var d = sub * pct / 100;
+      if (code.max) units.slice().sort(function (m, n) { return m - n; }).slice(0, code.max).forEach(function (price) { d += price * (combined - volPct) / 100; });
+      d = round2(d);
+      var exact = round2(sub - d), total = exact, step = config.totalRoundTo;
+      if (d > 0 && step > 0) total = Math.floor((exact + 0.001) / step) * step;
       return { sub: sub, disc: d, down: round2(exact - total), total: total };
     }
-    var card = side(sumCard), cash = side(sumCash);
+    var card = side(sumCard, unitsCard), cash = side(sumCash, unitsCash);
     return {
-      lines: lines, count: count, volPct: volPct, codePct: codePct, pct: pct, card: card, cash: cash,
+      lines: lines, count: count, volPct: volPct, codePct: codePct, codeMax: code.max, discounted: volPct > 0 || codePct > 0, card: card, cash: cash,
       saving: round2(card.total - cash.total),
       next: nextTier ? { need: nextTier.min - count, pct: nextTier.pct } : null
     };
   }
 
   function discountLabel(c) {
-    var vol = tf("sum_vol", { p: c.volPct }), code = tf("sum_code", { c: cart.code, p: c.codePct });
+    var vol = tf("sum_vol", { p: c.volPct }), code = tf(c.codeMax ? "sum_code_max" : "sum_code", { c: cart.code, p: c.codePct, n: c.codeMax });
     if (config.stackDiscounts) return c.volPct && c.codePct ? vol + " + " + code : (c.volPct ? vol : code);
     return c.codePct >= c.volPct ? code : vol;
   }
 
-  function orderText(c, tip) {
-    var out = [t("order_title"), ""];
-    c.lines.forEach(function (l) {
-      out.push(l.q + "× #" + l.x.number + (infoText(l.x) ? " " + infoText(l.x) : "") + " — " + catLabel(l.x) + (sessOf(l.x) > 1 ? " (" + tf("sessions_n", { n: sessOf(l.x) }) + ")" : ""));
-    });
-    out.push("");
-    if (c.pct) out.push(t("order_discount") + ": " + c.pct + "%");
-    out.push(t("order_total_cash") + ": " + fmt(c.cash.total));
-    out.push(t("order_total_card") + ": " + fmt(c.card.total));
-    out.push(t("order_pay") + ": " + t("pay_" + cart.pay));
-    if (tip) {
-      out.push(t("order_tip") + ": " + tip + "% (+" + fmt(tipAmount(c, tip)) + ")");
-      out.push(t("order_to_pay") + ": " + fmt(payTotal(c) + tipAmount(c, tip)));
-    }
-    return out.join("\n");
-  }
-
   function payTotal(c) { return (cart.pay === "card" ? c.card : c.cash).total; }
   function tipAmount(c, pct) { return round2(payTotal(c) * pct / 100); }
-  function copyText(txt) {
-    if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(txt);
-    return Promise.reject();
-  }
 
   var TIPS = [100, 50, 20];
-  var tipDlg = $("#tipDialog"), tipOrder = null;
+  var tipDlg = $("#tipDialog"), tipOrder = null, receipt = null, receiptCanvas = null;
   function openTip(c) {
     tipOrder = c;
-    copyText(orderText(c)).catch(function () {});
     var box = $("#tipOptions");
     box.textContent = "";
     TIPS.forEach(function (pct, i) {
@@ -530,20 +529,178 @@
     tipDlg.showModal();
   }
   function chooseTip(pct) {
-    var txt = orderText(tipOrder, pct);
-    function show(copied) {
-      var kind = pct ? "yes" : "no", area = $("#tipCopy");
-      $("#tipResultTitle").textContent = t("tip_" + kind + "_title");
-      $("#tipResultText").textContent = copied ? t("tip_" + kind + "_text") : t("tip_fail");
-      $("#tipSum").textContent = t("order_to_pay") + ": " + fmt(payTotal(tipOrder) + tipAmount(tipOrder, pct)) + " · " + t("pay_" + cart.pay);
-      area.hidden = copied;
-      area.value = copied ? "" : txt;
-      $("#tipAsk").hidden = true;
-      $("#tipResult").hidden = false;
-    }
-    copyText(txt).then(function () { show(true); }, function () { show(false); });
+    var kind = pct ? "yes" : "no", now = new Date();
+    function two(n) { return (n < 10 ? "0" : "") + n; }
+    receipt = {
+      c: tipOrder, pay: cart.pay, code: cart.code, tip: pct, extra: tipAmount(tipOrder, pct),
+      number: "BIS-" + String(now.getFullYear()).slice(2) + two(now.getMonth() + 1) + two(now.getDate()) + "-" + Math.floor(1000 + Math.random() * 9000),
+      date: now
+    };
+    $("#tipResultTitle").textContent = t("tip_" + kind + "_title");
+    $("#tipResultText").textContent = t("tip_" + kind + "_text");
+    $("#tipSum").textContent = t("order_to_pay") + ": " + fmt(payTotal(tipOrder) + receipt.extra) + " · " + t("pay_" + cart.pay);
+    $("#tipAsk").hidden = true;
+    $("#tipResult").hidden = false;
   }
   $("#tipNone").addEventListener("click", function () { chooseTip(0); });
+
+  function drawReceipt(order, logo) {
+    var W = 720, PAD = 48, INK = "#171514", MUTED = "#6d665f", ACCENT = "#d95a00";
+    var FONT = '"Outfit", system-ui, "Nirmala UI", "Noto Sans Devanagari", sans-serif';
+    var canvas = document.createElement("canvas"), ctx = canvas.getContext("2d");
+    var ops = [], y = 52;
+    var c = order.c, sel = order.pay === "card" ? c.card : c.cash;
+    function font(size, weight) { return (weight || 400) + " " + size + "px " + FONT; }
+    function lineHeight(size) { return Math.round(size * 1.42); }
+    function wrap(str, f, max) {
+      ctx.font = f;
+      var out = [], line = "";
+      String(str).split(" ").forEach(function (word) {
+        var next = line ? line + " " + word : word;
+        if (line && ctx.measureText(next).width > max) { out.push(line); line = word; }
+        else line = next;
+      });
+      out.push(line);
+      return out;
+    }
+    function draw(str, f, color, align, x, at) {
+      ops.push(function () { ctx.font = f; ctx.fillStyle = color; ctx.textAlign = align; ctx.fillText(str, x, at); });
+    }
+    function text(str, o) {
+      o = o || {};
+      var size = o.size || 23, f = font(size, o.weight);
+      wrap(str, f, o.max || W - PAD * 2).forEach(function (line) {
+        draw(line, f, o.color || INK, o.center ? "center" : "left", o.center ? W / 2 : PAD, y + lineHeight(size) / 2);
+        y += lineHeight(size);
+      });
+    }
+    function row(left, right, o) {
+      o = o || {};
+      var size = o.size || 23, f = font(size, o.rightWeight || o.weight || 600);
+      ctx.font = f;
+      draw(right, f, o.color || INK, "right", W - PAD, y + lineHeight(size) / 2);
+      text(left, { size: size, weight: o.weight, color: o.color, max: W - PAD * 2 - ctx.measureText(right).width - 24 });
+    }
+    function small(str) { text(str, { size: 19, color: MUTED }); }
+    function rule() {
+      var at = y + 18;
+      ops.push(function () {
+        ctx.strokeStyle = "#bfb7ad"; ctx.lineWidth = 2; ctx.setLineDash([8, 7]);
+        ctx.beginPath(); ctx.moveTo(PAD, at); ctx.lineTo(W - PAD, at); ctx.stroke(); ctx.setLineDash([]);
+      });
+      y += 36;
+    }
+
+    if (logo) {
+      var lw = 300, lh = Math.round(lw * logo.height / logo.width), top = y;
+      ops.push(function () { ctx.drawImage(logo, (W - lw) / 2, top, lw, lh); });
+      y += lh + 10;
+    }
+    text(t("marq_name"), { size: 32, weight: 800, center: true });
+    text(t("addr_full"), { size: 20, color: MUTED, center: true });
+    var phones = data.team.filter(function (m) { return m.role === "lead" && m.phone; }).map(function (m) { return m.phone; });
+    if (phones.length) text(t("loc_phone") + " " + phones.join(" · "), { size: 20, color: MUTED, center: true });
+    rule();
+    text(t("receipt_title"), { size: 27, weight: 800, color: ACCENT, center: true });
+    y += 8;
+    row(t("receipt_no"), order.number, { size: 20 });
+    row(t("receipt_date"), order.date.toLocaleString(lang === "hi" ? "hi-IN" : "de-DE", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" }), { size: 20 });
+    rule();
+
+    c.lines.forEach(function (l, i) {
+      var x = l.x, unit = order.pay === "card" ? priceCard(x) : priceCash(x), sessions = sessOf(x);
+      if (i) y += 14;
+      row(l.q + "×  #" + x.number + "  " + infoText(x), fmt(unit * sessions * l.q), { weight: 600, rightWeight: 700 });
+      small(catLabel(x));
+      if (sessions > 1) small((l.q > 1 ? l.q + " × " : "") + tf("sessions_n", { n: sessions }) + " × " + fmt(unit));
+      else if (l.q > 1) small(l.q + " × " + fmt(unit));
+    });
+    rule();
+
+    row(t("sum_sub"), fmt(sel.sub));
+    if (c.discounted) {
+      row(t("receipt_discount"), "−" + fmt(round2(sel.sub - sel.total)), { color: ACCENT });
+      if (c.volPct) small(tf("sum_vol", { p: c.volPct }));
+      if (c.codePct) small(tf(c.codeMax ? "sum_code_max" : "sum_code", { c: order.code, p: c.codePct, n: c.codeMax }));
+      if (sel.down > 0) small(t("sum_down"));
+    }
+    if (order.tip) row(t("order_tip") + " " + order.tip + "%", "+" + fmt(order.extra));
+    rule();
+    row(t("receipt_total"), fmt(sel.total + order.extra), { size: 36, weight: 800 });
+    y += 6;
+    row(t("order_pay"), t("pay_" + order.pay));
+    if (order.pay === "cash" && c.saving > 0) row(t("sum_save"), fmt(c.saving), { size: 19, color: MUTED });
+    rule();
+
+    text("✓ " + t("receipt_agb"), { size: 20, weight: 600, center: true });
+    if (c.lines.some(function (l) { return sessOf(l.x) > 1; })) text(tf("receipt_sessions", { d: config.sessionWaitDays }), { size: 18, color: MUTED, center: true });
+    text(t("receipt_noproof"), { size: 18, color: MUTED, center: true });
+    y += 18;
+    text(t("receipt_thanks"), { size: 28, weight: 800, center: true });
+    y += 14;
+    var barTop = y, digits = order.number.replace(/\D/g, "");
+    ops.push(function () {
+      var widths = [], total = 0, i, w;
+      for (i = 0; i < 44; i++) {
+        w = 2 + (Number(digits.charAt(i % digits.length)) + i * 7) % 4 * 2;
+        widths.push(w); total += w + 4;
+      }
+      var x = (W - total) / 2;
+      ctx.fillStyle = INK;
+      widths.forEach(function (bar) { ctx.fillRect(x, barTop, bar, 62); x += bar + 4; });
+    });
+    y += 62 + 48;
+
+    canvas.width = W; canvas.height = y;
+    ctx.textBaseline = "middle";
+    var tooth = 16, p;
+    ctx.fillStyle = "#faf7f1";
+    ctx.beginPath();
+    ctx.moveTo(0, tooth / 2);
+    for (p = 0; p < W; p += tooth) { ctx.lineTo(p + tooth / 2, 0); ctx.lineTo(p + tooth, tooth / 2); }
+    ctx.lineTo(W, y - tooth / 2);
+    for (p = W; p > 0; p -= tooth) { ctx.lineTo(p - tooth / 2, y); ctx.lineTo(p - tooth, y - tooth / 2); }
+    ctx.closePath();
+    ctx.fill();
+    ops.forEach(function (op) { op(); });
+    return canvas;
+  }
+
+  var receiptDlg = $("#receiptDialog");
+  function openReceipt() {
+    var img = $("#receiptImg"), order = receipt;
+    receiptCanvas = null;
+    img.removeAttribute("src");
+    $("#receiptFail").hidden = true;
+    tipDlg.close();
+    receiptDlg.showModal();
+    var logo = new Promise(function (resolve) {
+      var pic = new Image();
+      pic.onload = function () { resolve(pic); };
+      pic.onerror = function () { resolve(null); };
+      pic.src = "assets/img/logo-sm.png";
+    });
+    var fonts = document.fonts && document.fonts.load
+      ? Promise.all([400, 600, 700, 800].map(function (w) { return document.fonts.load(w + ' 20px "Outfit"'); })).catch(function () {})
+      : Promise.resolve();
+    Promise.all([logo, fonts]).then(function (ready) {
+      var canvas = drawReceipt(order, ready[0]), url;
+      try { url = canvas.toDataURL("image/png"); }
+      catch (e) { canvas = drawReceipt(order, null); url = canvas.toDataURL("image/png"); }
+      receiptCanvas = canvas;
+      img.src = url;
+      img.alt = t("receipt_title") + " " + order.number;
+      $(".receipt-scroll").scrollTop = 0;
+    });
+  }
+  $("#receiptBtn").addEventListener("click", openReceipt);
+  $("#receiptDownload").addEventListener("click", function () {
+    if (!receiptCanvas) return;
+    receiptCanvas.toBlob(function (blob) {
+      if (blob) download(receipt.number + ".png", blob);
+      else $("#receiptFail").hidden = false;
+    }, "image/png");
+  });
 
   function sumRow(cls, label, value) {
     var r = el("div", "sum-row" + (cls ? " " + cls : ""));
@@ -560,6 +717,7 @@
     badge.setAttribute("data-zero", c.count ? "0" : "1");
     cartBody.textContent = "";
     if (!c.lines.length) {
+      agbOk = false;
       cartBody.appendChild(el("p", "cart-empty", t("cart_empty")));
       return;
     }
@@ -611,7 +769,7 @@
     row.appendChild(input); row.appendChild(apply);
     codeBlock.appendChild(row);
     var msg = el("p", "code-msg");
-    if (cart.code) { msg.className = "code-msg ok"; msg.textContent = tf("cart_code_ok", { c: cart.code, p: config.codes[cart.code] }); }
+    if (cart.code) { var info = codeInfo(cart.code); msg.className = "code-msg ok"; msg.textContent = tf(info.max ? "cart_code_ok_max" : "cart_code_ok", { c: cart.code, p: info.pct, n: info.max }); }
     else if (codeMsg && !codeMsg.ok) { msg.className = "code-msg err"; msg.textContent = t("cart_code_bad"); }
     codeBlock.appendChild(msg);
     cartBody.appendChild(codeBlock);
@@ -632,7 +790,7 @@
 
     var sum = el("div", "sum");
     sum.appendChild(sumRow("", t("sum_sub"), fmt(sel.sub)));
-    if (c.pct > 0) sum.appendChild(sumRow("disc", discountLabel(c), "−" + fmt(round2(sel.sub - sel.total))));
+    if (c.discounted) sum.appendChild(sumRow("disc", discountLabel(c), "−" + fmt(round2(sel.sub - sel.total))));
     if (sel.down > 0) sum.appendChild(el("p", "sum-hint", t("sum_down")));
     sum.appendChild(sumRow("total", t("sum_total") + " · " + t("pay_" + cart.pay), fmt(sel.total)));
     cartBody.appendChild(sum);
@@ -661,7 +819,25 @@
 
     var actions = el("div", "cart-actions");
     var done = el("button", "btn btn-primary btn-sm", t("cart_done")); done.type = "button";
-    done.addEventListener("click", function () { openTip(c); });
+    var accept = el("div", "agb-accept"), label = el("label"), box = el("input"), read = el("button", "agb-read", t("agb_read")), warn = el("p", "agb-warn", t("agb_missing"));
+    box.type = "checkbox"; box.checked = agbOk;
+    read.type = "button";
+    read.addEventListener("click", openAgb);
+    warn.setAttribute("role", "alert"); warn.hidden = true;
+    label.appendChild(box); label.appendChild(el("span", "", t("agb_accept")));
+    accept.appendChild(label); accept.appendChild(read); accept.appendChild(warn);
+    cartBody.appendChild(accept);
+    function showAccepted() {
+      done.classList.toggle("blocked", !agbOk);
+      done.setAttribute("aria-disabled", agbOk ? "false" : "true");
+      if (agbOk) warn.hidden = true;
+    }
+    box.addEventListener("change", function () { agbOk = box.checked; showAccepted(); });
+    showAccepted();
+    done.addEventListener("click", function () {
+      if (!agbOk) { warn.hidden = false; box.focus(); return; }
+      openTip(c);
+    });
     var clear = el("button", "btn btn-ghost btn-sm", t("cart_clear")); clear.type = "button";
     clear.addEventListener("click", function () { cart.items = {}; saveCart(); renderCart(); renderTattoos(); });
     actions.appendChild(done); actions.appendChild(clear);
@@ -687,7 +863,7 @@
   cartBtn.addEventListener("click", openCart);
   $("#cartClose").addEventListener("click", closeCart);
   cartOverlay.addEventListener("click", closeCart);
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && cartEl.classList.contains("open") && !tipDlg.open) closeCart(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && cartEl.classList.contains("open") && !$("dialog[open]")) closeCart(); });
 
   function delButton(cls, fn) {
     var b = el("button", cls, "✕");
@@ -701,6 +877,28 @@
     return ((p[0] || "")[0] || "") + ((p[1] || "")[0] || "");
   }
 
+  function renderBooking() {
+    var main = $("#bookMain"), small = $("#bookSmall");
+    main.textContent = "";
+    small.textContent = "";
+    data.team.forEach(function (m) {
+      if (!m.phone) return;
+      var lead = m.role === "lead" || m.role === "deputy";
+      if (!lead && m.job !== "assist") return;
+      var item = el("li");
+      item.appendChild(el("b", "", m.phone));
+      item.appendChild(el("span", "", nameOf(m.name) + (lead ? " · " + t("grp_" + m.role) : "")));
+      (lead ? main : small).appendChild(item);
+    });
+    var pic = $("#bookPic"), src = window.BIS_DATA.bookingImage;
+    if (src && !pic.querySelector("img")) {
+      var img = el("img");
+      img.src = src; img.loading = "lazy"; img.alt = t("book_tablet");
+      pic.textContent = "";
+      pic.appendChild(img);
+      pic.classList.add("filled");
+    }
+  }
   function renderTeam() {
     var wrap = $("#teamWrap");
     wrap.textContent = "";
@@ -725,8 +923,8 @@
         card.appendChild(el("span", "member-shade"));
         card.appendChild(el("span", "member-idx", String(i + 1)));
         card.appendChild(el("h3", "member-name", nameOf(m.name)));
-        card.appendChild(el("p", "member-role", t("grp_" + role)));
-        if (m.job) card.appendChild(el("p", "member-job", t("job_" + m.job)));
+        if (m.job) card.appendChild(el("p", "member-role", t("job_" + m.job)));
+        if (m.extra) card.appendChild(el("p", "member-job", t("job_" + m.extra)));
         if (m.phone) {
           var ph2 = el("p", "member-phone");
           ph2.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>';
@@ -736,7 +934,7 @@
         if (isAdmin) card.appendChild(delButton("member-del", function () {
           if (!confirm(t("confirm_staff"))) return;
           data.team = data.team.filter(function (y) { return y !== m; });
-          persist(); renderTeam();
+          persist(); renderTeam(); renderBooking();
         }));
         grid.appendChild(card);
       });
@@ -750,6 +948,7 @@
     lbInfo.textContent = "";
     lbInfo.appendChild(el("h3", "", infoText(x) || "Tattoo #" + x.number));
     lbInfo.appendChild(el("p", "lbi-where", "#" + x.number + " · " + catLabel(x)));
+    if (x.desc) lbInfo.appendChild(el("p", "lbi-desc", typeof x.desc === "string" ? x.desc : x.desc[lang] || x.desc.de));
     var priced = hasPrice(x);
     if (priced) {
       var prices = el("div", "lbi-prices");
@@ -977,7 +1176,7 @@
       var m = { name: name, role: $("#sdRole").value, phone: $("#sdPhone").value.trim() };
       if (url) m.photo = url;
       data.team.push(m);
-      persist(); renderTeam(); sdlg.close();
+      persist(); renderTeam(); renderBooking(); sdlg.close();
     }
     if (file) readImage(file, 800).then(done); else done(null);
   });
@@ -1021,6 +1220,7 @@
       volumeDiscounts: config.volumeDiscounts,
       codes: seed.codes || {},
       sheets: seed.sheets,
+      bookingImage: seed.bookingImage,
       agb: seed.agb,
       tattoos: out.tattoos,
       team: out.team

@@ -25,6 +25,7 @@
       <a href="#tattoos" data-nav="tattoos" data-i18n="nav_tattoos">Tattoos</a>
       <a href="#team" data-nav="team" data-i18n="nav_team">Mitarbeiter</a>
       <a href="#standort" data-nav="standort" data-i18n="nav_location">Standort</a>
+      <a href="#termin" data-nav="termin" data-i18n="nav_booking">Termin</a>
     </nav>
     <div class="header-actions">
       <button type="button" class="cart-btn" id="cartBtn" data-i18n-aria="cart_title" aria-label="Warenkorb" hidden>
@@ -99,9 +100,8 @@
   <section class="section section-alt" id="team">
     <div class="wrap">
       <header class="section-head center reveal">
-        <p class="eyebrow" data-i18n="team_eyebrow">Die Kuratoren</p>
+        <p class="eyebrow" data-i18n="team_eyebrow">Tätowierer &amp; mehr</p>
         <h2 data-i18n="team_title">MITARBEITER</h2>
-        <p class="section-sub" data-i18n="team_sub">Präzision ohne Kompromiss. Zertifiziert in Hygiene und Sterilisation.</p>
         <button type="button" class="btn btn-primary btn-sm admin-only" id="addStaffBtn" hidden data-i18n="add">Hinzufügen</button>
       </header>
       <div id="teamWrap"></div>
@@ -111,7 +111,7 @@
   <section class="section" id="standort">
     <div class="wrap">
       <header class="section-head reveal">
-        <p class="eyebrow" data-i18n="loc_eyebrow">Das Refugium</p>
+        <p class="eyebrow" data-i18n="loc_eyebrow">Hier sind wir</p>
         <h2 data-i18n="loc_title">STANDORT</h2>
       </header>
       <div class="loc-grid">
@@ -162,6 +162,30 @@
       </div>
     </div>
   </section>
+
+  <section class="section section-alt" id="termin">
+    <div class="wrap">
+      <header class="section-head center reveal">
+        <p class="eyebrow" data-i18n="book_eyebrow">Dein nächstes Tattoo</p>
+        <h2 data-i18n="book_title">TERMIN</h2>
+      </header>
+      <div class="book-grid reveal">
+        <div class="book-col">
+          <h3 data-i18n="book_tablet">Termin übers Tablet beantragen</h3>
+          <div class="book-pic" id="bookPic"><span data-i18n="book_pic">Hier kommt noch ein Bild hin</span></div>
+          <p class="book-soon" data-i18n="book_soon">(Coming Soon)</p>
+        </div>
+        <i class="book-line" aria-hidden="true"></i>
+        <div class="book-col">
+          <h3 data-i18n="book_phone">Jetzt telefonisch einen Termin vereinbaren</h3>
+          <p class="book-text" data-i18n="book_text">Ruf uns an und mach deinen Termin zum Tattoo-Stechen aus. Nenn uns am besten gleich die Nummer deines Wunschmotivs.</p>
+          <ul class="book-main" id="bookMain"></ul>
+          <p class="eyebrow book-sub" data-i18n="job_assist">Assistenz</p>
+          <ul class="book-small" id="bookSmall"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">
@@ -179,6 +203,7 @@
         <li><a href="#tattoos" data-i18n="nav_tattoos">Tattoos</a></li>
         <li><a href="#team" data-i18n="nav_team">Mitarbeiter</a></li>
         <li><a href="#standort" data-i18n="nav_location">Standort</a></li>
+        <li><a href="#termin" data-i18n="nav_booking">Termin</a></li>
         <li><button type="button" class="agb-link" id="agbBtn" data-i18n="agb_link">AGB</button></li>
       </ul>
     </div>
@@ -227,8 +252,21 @@
     <h3 id="tipResultTitle" role="status"></h3>
     <p id="tipResultText"></p>
     <p class="tip-sum" id="tipSum"></p>
-    <textarea class="tip-copy" id="tipCopy" readonly hidden></textarea>
-    <button type="button" class="btn btn-primary btn-sm" data-close data-i18n="aria_close">Schließen</button>
+    <div class="tip-actions">
+      <button type="button" class="btn btn-primary btn-sm" id="receiptBtn" data-i18n="receipt_view">Beleg ansehen</button>
+      <button type="button" class="btn btn-ghost btn-sm" data-close data-i18n="aria_close">Schließen</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="dialog receipt-dialog" id="receiptDialog">
+  <h3 data-i18n="receipt_heading">Dein Beleg</h3>
+  <div class="receipt-scroll"><img id="receiptImg" alt=""></div>
+  <p class="receipt-hint" data-i18n="receipt_hint">Am Handy kannst du das Bild auch gedrückt halten und speichern.</p>
+  <p class="receipt-hint receipt-fail" id="receiptFail" role="alert" data-i18n="receipt_fail" hidden>Herunterladen ging nicht. Mach bitte einen Screenshot.</p>
+  <div class="dialog-actions">
+    <button type="button" class="btn btn-ghost btn-sm" data-close data-i18n="aria_close">Schließen</button>
+    <button type="button" class="btn btn-primary btn-sm" id="receiptDownload" data-i18n="receipt_download">Herunterladen</button>
   </div>
 </dialog>
 
