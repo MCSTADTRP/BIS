@@ -291,11 +291,7 @@
     keys.forEach(function (key) { list.appendChild(el("li", "", key)); });
   }
   function showPromo() {
-    var seen = false;
-    try { seen = sessionStorage.getItem("bis_promo") === "1"; } catch (e) {}
-    if (seen || !promoList().length) return;
-    try { sessionStorage.setItem("bis_promo", "1"); } catch (e) {}
-    $("#promoDialog").showModal();
+    if (promoList().length) $("#promoDialog").showModal();
   }
   $("#promoGo").addEventListener("click", function () {
     $("#promoDialog").close();
