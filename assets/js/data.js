@@ -18,6 +18,7 @@ window.BIS_DATA = {
     "NEUERÖFFNUNG": { pct: 25, max: 2 },
     "NEUEROEFFNUNG": { pct: 25, max: 2 }
   },
+  promoCodes: ["WINTER", "CHRISTMAS", "XMAS", "NEUERÖFFNUNG"],
   sheets: { path: "assets/img/tattoos-", per: 25, cols: 5, rows: 5, max: 303 },
   bookingImage: "",
   agb: [

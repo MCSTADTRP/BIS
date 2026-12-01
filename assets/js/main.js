@@ -62,7 +62,7 @@
       tip_100: "Legende", tip_50: "Stark", tip_20: "Okay …", tip_none: "gar kein Trinkgeld",
       tip_yes_title: "Du bist der Hammer!", tip_yes_text: "Dein Beleg ist fertig. Zeig ihn uns im Studio.",
       tip_no_title: "Oh. Okay.", tip_no_text: "Unsere Tätowierer weinen kurz. Dein Beleg ist trotzdem fertig.",
-      price_soon: "Preis folgt", agb_link: "AGB", agb_accept: "Ich akzeptiere die AGB", agb_read: "AGB lesen", agb_missing: "Bitte akzeptiere zuerst die AGB.", agb_title: "Allgemeine Geschäftsbedingungen"
+      price_soon: "Preis folgt", agb_link: "AGB", agb_accept: "Ich akzeptiere die AGB", agb_read: "AGB lesen", agb_missing: "Bitte akzeptiere zuerst die AGB.", agb_title: "Allgemeine Geschäftsbedingungen", promo_eyebrow: "Winter-Aktion & Neueröffnung", promo_title: "{p} % Rabatt", promo_sub: "auf bis zu {n} Tattoos", promo_hint: "Gib im Warenkorb einen dieser Codes ein:", promo_go: "Tattoos ansehen"
     },
     hi: {
       nav_home: "होम", nav_tattoos: "टैटू", nav_team: "कर्मचारी", nav_location: "स्थान", nav_booking: "अपॉइंटमेंट", book_eyebrow: "आपका अगला टैटू", book_title: "अपॉइंटमेंट", book_tablet: "टैबलेट से अपॉइंटमेंट माँगें",
@@ -124,7 +124,7 @@
       tip_100: "लीजेंड", tip_50: "शानदार", tip_20: "ठीक है …", tip_none: "कोई टिप नहीं",
       tip_yes_title: "आप कमाल हैं!", tip_yes_text: "आपकी रसीद तैयार है। इसे स्टूडियो में हमें दिखाएं।",
       tip_no_title: "ओह। ठीक है।", tip_no_text: "हमारे कलाकार थोड़ा रो लेंगे। आपकी रसीद फिर भी तैयार है।",
-      price_soon: "मूल्य जल्द", agb_link: "नियम व शर्तें", agb_accept: "मुझे नियम व शर्तें स्वीकार हैं", agb_read: "शर्तें पढ़ें", agb_missing: "कृपया पहले नियम व शर्तें स्वीकार करें।", agb_title: "सामान्य नियम व शर्तें"
+      price_soon: "मूल्य जल्द", agb_link: "नियम व शर्तें", agb_accept: "मुझे नियम व शर्तें स्वीकार हैं", agb_read: "शर्तें पढ़ें", agb_missing: "कृपया पहले नियम व शर्तें स्वीकार करें।", agb_title: "सामान्य नियम व शर्तें", promo_eyebrow: "विंटर ऑफ़र और नया उद्घाटन", promo_title: "{p}% छूट", promo_sub: "अधिकतम {n} टैटू पर", promo_hint: "कार्ट में इनमें से कोई कोड डालें:", promo_go: "टैटू देखें"
     }
   };
 
@@ -275,7 +275,32 @@
     renderBooking();
     renderCart();
     renderAgb();
+    renderPromo();
   }
+
+  function promoList() {
+    return (seed.promoCodes || []).filter(function (key) { var c = config.codes[key]; return c && typeof c === "object"; });
+  }
+  function renderPromo() {
+    var keys = promoList();
+    if (!keys.length) return;
+    var code = config.codes[keys[0]], list = $("#promoCodes");
+    $("#promoTitle").textContent = tf("promo_title", { p: code.pct });
+    $("#promoSub").textContent = tf("promo_sub", { n: code.max });
+    list.textContent = "";
+    keys.forEach(function (key) { list.appendChild(el("li", "", key)); });
+  }
+  function showPromo() {
+    var seen = false;
+    try { seen = sessionStorage.getItem("bis_promo") === "1"; } catch (e) {}
+    if (seen || !promoList().length) return;
+    try { sessionStorage.setItem("bis_promo", "1"); } catch (e) {}
+    $("#promoDialog").showModal();
+  }
+  $("#promoGo").addEventListener("click", function () {
+    $("#promoDialog").close();
+    $("#tattoos").scrollIntoView({ behavior: "smooth" });
+  });
 
   function renderAgb() {
     var list = $("#agbList");
@@ -1220,6 +1245,7 @@
       volumeDiscounts: config.volumeDiscounts,
       codes: seed.codes || {},
       sheets: seed.sheets,
+      promoCodes: seed.promoCodes,
       bookingImage: seed.bookingImage,
       agb: seed.agb,
       tattoos: out.tattoos,
@@ -1248,4 +1274,5 @@
 
   applyLang();
   observeReveals();
+  showPromo();
 })();
